@@ -1,7 +1,7 @@
 Welcome to the Prostate-cANcer-graDe-Assessment-PANDA-Challenge wiki!
 
 
-repo to do list:
+# repo to do list:
 
 Notebooks to upload to github:
 * Striplication
